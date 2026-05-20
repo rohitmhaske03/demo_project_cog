@@ -10,6 +10,8 @@ public class Test_steps {
 		@Given("User is on Home Page")
 		public void user_is_on_home_page() {
 		   System.out.println("====================user_is_on_home_page()==================");
+ System.out.println("====================some updations are done==================");
+
 		}
 		
 		@When("User Navigate to LogIn Page")
